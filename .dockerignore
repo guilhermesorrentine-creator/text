@@ -1,0 +1,26 @@
+# Ignorar logs e caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.system_generated/
+
+# Ignorar pastas locais e ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+.git/
+.gitignore
+
+# Ignorar dados locais sensíveis
+.env
+db.sqlite
+*.db
+scratch/
+
+# Ignorar arquivos desnecessários
+Dockerfile
+.dockerignore
+*.md
